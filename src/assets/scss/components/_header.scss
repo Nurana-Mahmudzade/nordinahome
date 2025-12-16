@@ -1,0 +1,49 @@
+.header {
+  width: 100%;
+  padding: 24px 0px 52px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  .container {
+    .topHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .navBar {
+        .navList {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 30px;
+          .listItem {
+            a {
+              color: #1a1a1a;
+              font-size: 15px;
+              &:hover {
+                color: #abb8c3;
+              }
+            }
+          }
+        }
+      }
+      .userArea {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+    }
+    .bottomHeader {
+      width: 100%;
+      background-color: #0d0d0d;
+      color: #fff;
+      padding: 8px 0px;
+      text-align: center;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      font-size: 12px;
+    }
+  }
+}
